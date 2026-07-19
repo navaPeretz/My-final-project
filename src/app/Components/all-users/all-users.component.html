@@ -1,0 +1,38 @@
+
+  <!-- כרטסי משתמשים -->
+  <div *ngFor="let f of listU">
+    <mat-card class="user-card card2">
+        <mat-card-header>
+          <div mat-card-avatar class="user-avatar">
+            <mat-icon>person</mat-icon>
+          </div>
+          <mat-card-title>{{f.firstName}}  {{f.lastName}}</mat-card-title>
+          <mat-card-subtitle>{{f.email}}</mat-card-subtitle>
+        </mat-card-header>
+        <mat-card-content>
+            <mat-card-subtitle>{{f.phone}}</mat-card-subtitle><br>
+            <mat-card-subtitle>{{f.firstHelp}}</mat-card-subtitle><br>  
+        </mat-card-content>
+      </mat-card>
+    
+    
+  </div>
+
+
+  <!-- <mat-card *ngFor="let user of listU" class="user-card">
+    <mat-card-header>
+      <div mat-card-avatar class="user-avatar"></div>
+      <mat-card-subtitle>{{user.lastName}}</mat-card-subtitle><br>
+          
+    </mat-card-header>
+    <mat-card-content>
+      תוכן נוסף אם נדרש 
+    </mat-card-content>
+    <mat-card-actions>
+      <!-- פעולות כמו כפתורים כאן 
+    </mat-card-actions>
+  </mat-card> -->
+  
+
+  
+  

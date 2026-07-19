@@ -1,0 +1,29 @@
+<!-- סינון לפי סוג טיול - הסלקטור -->
+<mat-form-field>
+  <mat-label>{{selectedItem}}</mat-label>
+  <mat-select [(ngModel)]="selectedItem" (ngModelChange)="filter1()">
+    <mat-option value='nameType'>-- all --</mat-option>
+    <div *ngFor="let t of ListTT">
+      <mat-option [value]="t.nameType">{{t.nameType}}</mat-option>
+    </div>
+
+  </mat-select>
+</mat-form-field>
+
+<!-- כרטסי טיולים -->
+<div *ngFor="let f of ListC">
+  <div>
+    <mat-card class="card2" *ngIf="!compareDates(f.date)">
+      <mat-card-header>
+        <mat-card-title class="det">{{f.destination}}</mat-card-title>
+        <mat-card-subtitle>{{f.date}}</mat-card-subtitle><br>
+        <mat-card-subtitle><img mat-card-image class="img" src="../../../assets/Img/תמונות טיולים/{{f.picture}}.jpg"
+            alt="Photo of a Shiba Inu">
+        </mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-actions align="end">
+        <button mat-button (click)="send(f.id)">Details</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>

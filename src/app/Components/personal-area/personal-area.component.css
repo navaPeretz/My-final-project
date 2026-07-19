@@ -1,0 +1,13 @@
+/* ערכי הסגנון לכפתור בצבע תכלת ירוק */
+.green-button {
+    background-color: #4CAF50; /* צבע רקע ירוק */
+    color: white; /* צבע טקסט לבן */
+  }
+  .b{
+    margin-left: 45%;
+    float: left;
+  }
+  .bu{
+    margin: 10px;
+
+  }

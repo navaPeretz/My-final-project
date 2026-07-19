@@ -1,0 +1,40 @@
+  <!-- פרטי טיול -->
+  <mat-card class="example-card">
+    <mat-card-header  class="dialog">
+      <div mat-card-avatar class="example-header-image"></div>
+      <mat-card-title>יעד:{{thisTrip.destination}}</mat-card-title>
+      <mat-card-subtitle>תאריך יציאה:{{thisTrip.date}}</mat-card-subtitle>
+    </mat-card-header>
+    <img mat-card-image class="img" src="../../../assets/Img/תמונות טיולים/{{thisTrip.picture}}.jpg" alt="Photo of a Shiba Inu">
+    <mat-card-content class="details">
+      <p>
+      רמת הטיול:{{thisTrip.nameType}}
+      </p>
+      <p>      
+        שעת יציאה:{{thisTrip.hourExite}}
+    </p>
+    <p>      
+        אורך הטיול:{{thisTrip.longOfTrip}}
+    </p>
+    <p>מספר המקומות הפנויים:{{thisTrip.numEmptyPlace}}</p>
+    <p>מחיר: {{thisTrip.price}}</p>
+    <p>האם נצרכת עזרה ראשונה? {{thisTrip.isNeedFirstHelp}}</p>
+
+    </mat-card-content>
+    <mat-card-actions>
+      <button *ngIf="thisUser.id != null" (click)="invent()" mat-button >Invention</button>
+      <form (ngSubmit)="send()" *ngIf = "inv == true" >
+        <div class="input-wrapper">
+          <button mat-button color="warn" (click)="cls()">ביטול</button>
+          
+          <input class="inpt" type="number" placeholder="amount" name="numPlace" [(ngModel)]="invention.numPlace" />
+          <input type="submit" >
+        </div>
+      </form>
+    </mat-card-actions>
+  </mat-card>
+  
+        
+  
+
+

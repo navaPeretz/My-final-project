@@ -1,0 +1,34 @@
+C:\C#\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.deps.json
+C:\C#\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.runtimeconfig.json
+C:\C#\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.dll
+C:\C#\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.pdb
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.csproj.AssemblyReference.cache
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.AssemblyInfoInputs.cache
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.AssemblyInfo.cs
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.csproj.CoreCompileInputs.cache
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.dll
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\refint\DTO.dll
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.pdb
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.genruntimeconfig.cache
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\ref\DTO.dll
+C:\C#\Angular_ServerProject\DTO\bin\Debug\net7.0\Dal.dll
+C:\C#\Angular_ServerProject\DTO\bin\Debug\net7.0\Dal.pdb
+C:\C#\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.csproj.CopyComplete
+D:\angular project\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.deps.json
+D:\angular project\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.runtimeconfig.json
+D:\angular project\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.dll
+D:\angular project\Angular_ServerProject\DTO\bin\Debug\net7.0\DTO.pdb
+D:\angular project\Angular_ServerProject\DTO\bin\Debug\net7.0\Dal.dll
+D:\angular project\Angular_ServerProject\DTO\bin\Debug\net7.0\Dal.pdb
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.csproj.AssemblyReference.cache
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.AssemblyInfoInputs.cache
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.AssemblyInfo.cs
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.csproj.CoreCompileInputs.cache
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.csproj.Up2Date
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.dll
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\refint\DTO.dll
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.pdb
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\DTO.genruntimeconfig.cache
+D:\angular project\Angular_ServerProject\DTO\obj\Debug\net7.0\ref\DTO.dll

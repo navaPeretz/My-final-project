@@ -1,0 +1,676 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\angular project\\Angular_ServerProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|d:\\angular project\\angular_serverproject\\dto\\dto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|solutionrelative:dto\\dto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\icontaxt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\icontaxt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\6.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\modols1\\tripdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\modols1\\tripdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\modols1\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\modols1\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\functions\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\functions\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\repositories\\inventionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\repositories\\inventionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\modols1\\invention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\modols1\\invention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\functions\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\functions\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\functions\\inventions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\functions\\inventions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\intefaces\\itrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\intefaces\\itrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\functions\\typetrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\functions\\typetrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|d:\\angular project\\angular_serverproject\\webapi\\controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|d:\\angular project\\angular_serverproject\\webapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|d:\\angular project\\angular_serverproject\\dto\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|solutionrelative:dto\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\modols1\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\modols1\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|d:\\angular project\\angular_serverproject\\dto\\classes\\typetripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|solutionrelative:dto\\classes\\typetripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|d:\\angular project\\angular_serverproject\\dto\\classes\\tripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|solutionrelative:dto\\classes\\tripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\repositories\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\repositories\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\repositories\\typetriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\repositories\\typetriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|d:\\angular project\\angular_serverproject\\dto\\classes\\inventiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|solutionrelative:dto\\classes\\inventiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\interface\\itrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\interface\\itrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\intefaces\\iinvention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\intefaces\\iinvention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\intefaces\\iusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\intefaces\\iusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\intefaces\\itypetrips.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\intefaces\\itypetrips.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\interface\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\interface\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\interface\\itypetrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\interface\\itypetrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\interface\\iinvention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\interface\\iinvention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|d:\\angular project\\angular_serverproject\\dto\\classes\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88E8482-ABB1-4161-AD06-683DC1E4B509}|DTO\\DTO.csproj|solutionrelative:dto\\classes\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|d:\\angular project\\angular_serverproject\\dal\\modols1\\typetrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05480F1A-9E7B-45B0-86D3-FB269AEE7BA6}|Dal\\Dal.csproj|solutionrelative:dal\\modols1\\typetrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|d:\\angular project\\angular_serverproject\\webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|solutionrelative:webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|d:\\angular project\\angular_serverproject\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|d:\\angular project\\angular_serverproject\\webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|d:\\angular project\\angular_serverproject\\webapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B15F0A35-41E0-4DE7-AB22-4E40A1DD1B57}|WebApi\\WebApi.csproj|solutionrelative:webapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|d:\\angular project\\angular_serverproject\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4CACB383-AD28-4B4F-BEB4-E65263964149}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#\\Angular_ServerProject\\Dal\\TripDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#\\Angular_ServerProject\\WebApi\\TripDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\6.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\6.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ViewState": "AQIAAIIAAAAAAAAAAAAswIQAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2024-02-21T08:13:03.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dal.csproj",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Dal.csproj",
+              "RelativeDocumentMoniker": "Dal\\Dal.csproj",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Dal.csproj",
+              "RelativeToolTip": "Dal\\Dal.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-02-21T08:13:03.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceCollectionExtension.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\ServiceCollectionExtension.cs",
+              "RelativeDocumentMoniker": "BLL\\ServiceCollectionExtension.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\ServiceCollectionExtension.cs",
+              "RelativeToolTip": "BLL\\ServiceCollectionExtension.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IContaxt.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\IContaxt.cs",
+              "RelativeDocumentMoniker": "Dal\\IContaxt.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\IContaxt.cs",
+              "RelativeToolTip": "Dal\\IContaxt.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwA8AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DTO.csproj",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\DTO\\DTO.csproj",
+              "RelativeDocumentMoniker": "DTO\\DTO.csproj",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\DTO\\DTO.csproj",
+              "RelativeToolTip": "DTO\\DTO.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-02-21T08:13:03.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceCollectionExtension.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\ServiceCollectionExtension.cs",
+              "RelativeDocumentMoniker": "Dal\\ServiceCollectionExtension.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\ServiceCollectionExtension.cs",
+              "RelativeToolTip": "Dal\\ServiceCollectionExtension.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TripDbContext.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\TripDbContext.cs",
+              "RelativeDocumentMoniker": "Dal\\Modols1\\TripDbContext.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\TripDbContext.cs",
+              "RelativeToolTip": "Dal\\Modols1\\TripDbContext.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAADwvzUAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\User.cs",
+              "RelativeDocumentMoniker": "Dal\\Modols1\\User.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\User.cs",
+              "RelativeToolTip": "Dal\\Modols1\\User.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwBcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersRepository.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\UsersRepository.cs",
+              "RelativeDocumentMoniker": "Dal\\Repositories\\UsersRepository.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\UsersRepository.cs",
+              "RelativeToolTip": "Dal\\Repositories\\UsersRepository.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAawG8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\Users.cs",
+              "RelativeDocumentMoniker": "BLL\\Functions\\Users.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\Users.cs",
+              "RelativeToolTip": "BLL\\Functions\\Users.cs",
+              "ViewState": "AQIAAFAAAAAAAAAAAAAqwDwAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\Trip.cs",
+              "RelativeDocumentMoniker": "BLL\\Functions\\Trip.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\Trip.cs",
+              "RelativeToolTip": "BLL\\Functions\\Trip.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAADwv04AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITrip.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\ITrip.cs",
+              "RelativeDocumentMoniker": "BLL\\Intefaces\\ITrip.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\ITrip.cs",
+              "RelativeToolTip": "BLL\\Intefaces\\ITrip.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAEwA4AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Inventions.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\Inventions.cs",
+              "RelativeDocumentMoniker": "BLL\\Functions\\Inventions.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\Inventions.cs",
+              "RelativeToolTip": "BLL\\Functions\\Inventions.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAEwCkAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TypeTrip.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\TypeTrip.cs",
+              "RelativeDocumentMoniker": "BLL\\Functions\\TypeTrip.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Functions\\TypeTrip.cs",
+              "RelativeToolTip": "BLL\\Functions\\TypeTrip.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAEwEoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InventionRepository.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\InventionRepository.cs",
+              "RelativeDocumentMoniker": "Dal\\Repositories\\InventionRepository.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\InventionRepository.cs",
+              "RelativeToolTip": "Dal\\Repositories\\InventionRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\DTO\\Mapper.cs",
+              "RelativeDocumentMoniker": "DTO\\Mapper.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\DTO\\Mapper.cs",
+              "RelativeToolTip": "DTO\\Mapper.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAEwCUAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\WebApi\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\WebApi\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAQwDQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Invention.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\Invention.cs",
+              "RelativeDocumentMoniker": "Dal\\Modols1\\Invention.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\Invention.cs",
+              "RelativeToolTip": "Dal\\Modols1\\Invention.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAswBUAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\Trip.cs",
+              "RelativeDocumentMoniker": "Dal\\Modols1\\Trip.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\Trip.cs",
+              "RelativeToolTip": "Dal\\Modols1\\Trip.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TypeTripDTO.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\TypeTripDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\Classes\\TypeTripDTO.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\TypeTripDTO.cs",
+              "RelativeToolTip": "DTO\\Classes\\TypeTripDTO.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAzwAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InventionDTO.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\InventionDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\Classes\\InventionDTO.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\InventionDTO.cs",
+              "RelativeToolTip": "DTO\\Classes\\InventionDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TripController.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\WebApi\\Controllers\\TripController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\TripController.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\WebApi\\Controllers\\TripController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\TripController.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAADgv1YAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ITrip.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\ITrip.cs",
+              "RelativeDocumentMoniker": "Dal\\Interface\\ITrip.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\ITrip.cs",
+              "RelativeToolTip": "Dal\\Interface\\ITrip.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAEwAwAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TripRepository.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\TripRepository.cs",
+              "RelativeDocumentMoniker": "Dal\\Repositories\\TripRepository.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\TripRepository.cs",
+              "RelativeToolTip": "Dal\\Repositories\\TripRepository.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAApwBEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TripDTO.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\TripDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\Classes\\TripDTO.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\TripDTO.cs",
+              "RelativeToolTip": "DTO\\Classes\\TripDTO.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAA9wBMAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TypeTripRepository.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\TypeTripRepository.cs",
+              "RelativeDocumentMoniker": "Dal\\Repositories\\TypeTripRepository.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Repositories\\TypeTripRepository.cs",
+              "RelativeToolTip": "Dal\\Repositories\\TypeTripRepository.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAEwEEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUsers.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\IUsers.cs",
+              "RelativeDocumentMoniker": "BLL\\Intefaces\\IUsers.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\IUsers.cs",
+              "RelativeToolTip": "BLL\\Intefaces\\IUsers.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABAAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IInvention.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\IInvention.cs",
+              "RelativeDocumentMoniker": "BLL\\Intefaces\\IInvention.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\IInvention.cs",
+              "RelativeToolTip": "BLL\\Intefaces\\IInvention.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAcwAwAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ITypeTrips.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\ITypeTrips.cs",
+              "RelativeDocumentMoniker": "BLL\\Intefaces\\ITypeTrips.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\Intefaces\\ITypeTrips.cs",
+              "RelativeToolTip": "BLL\\Intefaces\\ITypeTrips.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAnwA0AAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\IUser.cs",
+              "RelativeDocumentMoniker": "Dal\\Interface\\IUser.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\IUser.cs",
+              "RelativeToolTip": "Dal\\Interface\\IUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ITypeTrip.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\ITypeTrip.cs",
+              "RelativeDocumentMoniker": "Dal\\Interface\\ITypeTrip.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\ITypeTrip.cs",
+              "RelativeToolTip": "Dal\\Interface\\ITypeTrip.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAvwAsAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IInvention.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\IInvention.cs",
+              "RelativeDocumentMoniker": "Dal\\Interface\\IInvention.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Interface\\IInvention.cs",
+              "RelativeToolTip": "Dal\\Interface\\IInvention.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\UserDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\Classes\\UserDTO.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\DTO\\Classes\\UserDTO.cs",
+              "RelativeToolTip": "DTO\\Classes\\UserDTO.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAA6wBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TypeTrip.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\TypeTrip.cs",
+              "RelativeDocumentMoniker": "Dal\\Modols1\\TypeTrip.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\Dal\\Modols1\\TypeTrip.cs",
+              "RelativeToolTip": "Dal\\Modols1\\TypeTrip.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WebApi.csproj",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\WebApi\\WebApi.csproj",
+              "RelativeDocumentMoniker": "WebApi\\WebApi.csproj",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\WebApi\\WebApi.csproj",
+              "RelativeToolTip": "WebApi\\WebApi.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-02-21T08:13:03.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi\\Program.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\WebApi\\Program.cs",
+              "RelativeToolTip": "WebApi\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\WebApi\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApi\\WeatherForecast.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\WebApi\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApi\\WeatherForecast.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\WebApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\WebApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T20:31:14.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "D:\\angular project\\Angular_ServerProject\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "D:\\angular project\\Angular_ServerProject\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-02-21T08:13:03.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TripDbContext.cs",
+              "DocumentMoniker": "C:\\C#\\Angular_ServerProject\\Dal\\TripDbContext.cs",
+              "ToolTip": "C:\\C#\\Angular_ServerProject\\Dal\\TripDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-12-20T21:25:10.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TripDbContext.cs",
+              "DocumentMoniker": "C:\\C#\\Angular_ServerProject\\WebApi\\TripDbContext.cs",
+              "ToolTip": "C:\\C#\\Angular_ServerProject\\WebApi\\TripDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-12-28T17:31:04.939Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

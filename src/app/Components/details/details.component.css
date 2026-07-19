@@ -1,0 +1,49 @@
+.dialog{
+    margin: 5px;
+    background-color: rgb(236, 234, 198);
+}
+
+.img{
+    width: 350px;
+    height: 400px;
+    margin: 10px;
+    float: left;
+}
+.details{
+    text-align: center;
+}
+.input-wrapper {
+    position: relative;
+    margin-bottom: 20px;
+  }
+  
+  .input-wrapper input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #3f51b5; /* צבע קו תחתון */
+    outline: none;
+    font-size: 16px;
+    transition: border-bottom-color 0.3s ease; /* אנימציה של הצבע */
+  }
+  
+  .input-wrapper input:focus {
+    border-bottom-color: #f50057; /* צבע קו תחתון בזמן קליק */
+  }
+  
+  .input-wrapper i.material-icons {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    color: #757575; /* צבע האייקון */
+    cursor: pointer;
+  }
+  
+  .input-wrapper input::placeholder {
+    color: #757575; /* צבע טקסט הקישור */
+  }
+ .inpt{
+    float: left;
+  }
+  

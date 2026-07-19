@@ -1,0 +1,31 @@
+
+   .card{
+    float: left;
+    margin: 5px;
+   }
+
+   .example-card {
+    width: 30%;
+    float: left;
+    margin: 8px;
+    color: black;
+  }
+  .example-header-image {
+    height: 80px;
+  }
+  h1{
+    color: black;
+  }
+  .card2{
+    width:  18%;
+    float: left;
+    margin: 10px;
+  }
+  .det{
+    color: black;
+  }
+  .img{
+    width: 250px;
+    height: 320px;
+  }
+  

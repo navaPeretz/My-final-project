@@ -1,0 +1,38 @@
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.deps.json
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.runtimeconfig.json
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.dll
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.pdb
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.csproj.AssemblyReference.cache
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.AssemblyInfoInputs.cache
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.AssemblyInfo.cs
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.csproj.CoreCompileInputs.cache
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.dll
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\refint\BLL.dll
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.pdb
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.genruntimeconfig.cache
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\ref\BLL.dll
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\Dal.dll
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\DTO.dll
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\Dal.pdb
+C:\C#\Angular_ServerProject\BLL\bin\Debug\net7.0\DTO.pdb
+C:\C#\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.csproj.CopyComplete
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.deps.json
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.runtimeconfig.json
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.dll
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\BLL.pdb
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\Dal.dll
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\DTO.dll
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\Dal.pdb
+D:\angular project\Angular_ServerProject\BLL\bin\Debug\net7.0\DTO.pdb
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.csproj.AssemblyReference.cache
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.AssemblyInfoInputs.cache
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.AssemblyInfo.cs
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.csproj.CoreCompileInputs.cache
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.csproj.Up2Date
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.dll
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\refint\BLL.dll
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.pdb
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\BLL.genruntimeconfig.cache
+D:\angular project\Angular_ServerProject\BLL\obj\Debug\net7.0\ref\BLL.dll

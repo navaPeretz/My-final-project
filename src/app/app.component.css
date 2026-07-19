@@ -1,0 +1,38 @@
+/* .aaa{
+    background-image:url(../assets/Img/מצגת1.gif);
+    background-repeat: repeat;
+} */
+.logo{
+    height: 40%;
+    float: right;
+}
+
+.links{
+    font-size: 25px;
+    float: left;
+    margin-top: 28%;
+    margin-left: 3%;
+    
+}
+
+a{
+    color: rgb(123, 156, 188);
+    text-decoration: none;
+    margin: 10px;
+}
+
+.nav{
+    background-image: url("../assets/Img/Trips\ for/12.png");
+    height: 65%;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.user{
+    margin-right: 40%;
+}
+
+.active {
+    font-size: 150%;
+    color: rgba(241, 235, 223, 0.944);
+}

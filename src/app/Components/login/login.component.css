@@ -1,0 +1,14 @@
+.black{
+    color: black;
+}
+.login{
+    width: 25%;
+    text-align: center;
+    margin-right: 35%;
+}
+.title{
+    color: black;
+    float: left;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: xx-large;
+}
