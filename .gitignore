@@ -1,0 +1,16 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+.vs/
+
+# Angular / Node.js
+node_modules/
+dist/
+.angular/
+
+# User-specific IDE files
+*.user
+*.suo
+
+# Local configuration / secrets
+appsettings.Development.json
